@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select e Option</title>
+</head>
+<body>
+    <h1>Trabalhando com formulário - Select e Option</h1>
+    <form action="" method="post" enctype="multipart/form-data"><h2>Formulário de Inscrição</h2>
+        
+    <label for="nome">Nome</label>
+    <br>
+    <input type="text" name="nome" id="nome" size="50" placeholder="Informe seu nome" required autofocus><br>
+    <br>
+    <label for="email">E-mail</label>
+    <br>
+    <input type="email" id="email" name="email" size="50" placeholder="Informe seu E-mail" required><br>
+    <br>
+    <label for="tipo">Tipo</label>
+    <br>
+    <select name="tipo" id="tipo">
+        <option value="elogio">Elogio</option>
+        <option value="sugestao" selected>Sugestão</option>
+        <option value="reclamacao">Reclamação</option>
+    </select>
+    <br><br>
+    <label for="descricao">Descrição</label>
+    <br>
+    <textarea name="descricao" id="descricao" cols="40" rows="10" placeholder="Informe sua Descrição"></textarea>
+    <br><br>
+    <label for="anexo">Anexo</label>
+    <input type="file" name="anexo" id="anexo">
+    <hr>
+    <center><input type="submit" value="Enviar">
+    <input type="reset" value="Resetar"></center>
+    <hr>
+    </form>
+</body>

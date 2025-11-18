@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo de Modal com Bootstrap</title>
+  <!-- Link para o CSS do Bootstrap via CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" crossorigin="anonymous">
+  <!-- Link para o CSS personalizado -->
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+  <!-- Cabeçalho: fica no topo da página -->
+  <div class="container mt-3">
+    <h1>Exemplo de Modal com Bootstrap</h1>
+  </div>
+
+  <!-- Container exclusivo para o botão, centralizado horizontal e verticalmente -->
+  <div class="d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#meuModal">
+      Abrir Modal
+    </button>
+  </div>
+
+  <!-- Estrutura do Modal -->
+  <div class="modal fade" id="meuModal" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="modalLabel">Título do Modal</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Modal é uma janela de diálogo que aparece sobre a interface principal para exibir informações ou solicitar ações, sem que o usuário precise sair da página atual. Vocês deverão fazer na página de vocês!!</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script do Bootstrap (inclui Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</body>
+</html>
